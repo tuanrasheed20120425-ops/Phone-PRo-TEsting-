@@ -18,7 +18,7 @@
         android:allowBackup="true"
         android:label="Phone Pro"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Material3.DayNight.NoActionBar"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar"
         tools:targetApi="34">
 
         <activity
